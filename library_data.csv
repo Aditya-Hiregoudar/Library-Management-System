@@ -1,0 +1,31 @@
+id,name,author,status,issuer
+B001,Python Basics,John Doe,Available,N/A
+B002,Data Structures,Jane Smith,Issued,Alice
+B003,Intro to Algorithms,Robert Brown,Available,N/A
+B004,Web Development,Emily White,Available,N/A
+B005,Database Systems,Michael Green,Issued,Bob
+B006,Operating Systems,Linda Black,Available,N/A
+B007,Computer Networks,David Wilson,Available,N/A
+B008,Software Engineering,Sarah Johnson,Issued,Charlie
+B009,Machine Learning,James Lee,Available,N/A
+B010,Artificial Intelligence,Patricia Adams,Available,N/A
+B011,Discrete Mathematics,Kevin Scott,Available,N/A
+B012,Cloud Computing,Angela Young,Issued,Daniel
+B013,Compiler Design,George King,Available,N/A
+B014,Computer Graphics,Laura Hall,Available,N/A
+B015,Mobile App Development,Rachel Allen,Issued,Eva
+B016,Information Security,Mark Baker,Available,N/A
+B017,Digital Logic,Ronald Wright,Available,N/A
+B018,Big Data Analytics,Stephanie Clark,Issued,Frank
+B019,Cybersecurity Basics,William Lewis,Available,N/A
+B020,Artificial Neural Networks,Nancy Walker,Available,N/A
+B021,Game Development,Justin Turner,Available,N/A
+B022,Software Testing,Rebecca Phillips,Issued,Gary
+B023,Embedded Systems,Daniel Campbell,Available,N/A
+B024,Computer Vision,Karen Mitchell,Available,N/A
+B025,Internet of Things,Brandon Parker,Issued,Helen
+B026,Parallel Computing,Michelle Evans,Available,N/A
+B027,Human Computer Interaction,Patrick Edwards,Available,N/A
+B028,Data Mining,Olivia Collins,Issued,Ian
+B029,Quantum Computing,Samuel Stewart,Available,N/A
+B030,Blockchain Basics,Amanda Morris,Available,N/A
